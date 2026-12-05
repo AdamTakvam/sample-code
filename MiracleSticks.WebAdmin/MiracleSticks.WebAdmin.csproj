@@ -159,6 +159,7 @@
     <Content Include="Views\Home\ListAdminUsers.cshtml" />
   </ItemGroup>
   <ItemGroup>
+    <PackageReference Include="jQuery.Validation" Version="1.19.3" />
     <Content Include="Views\Home\ListRegistrations.cshtml" />
   </ItemGroup>
   <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
